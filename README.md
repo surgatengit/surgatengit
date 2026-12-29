@@ -6,7 +6,4 @@
 - ⚡ Fun fact: ... CTRL+C CTRL+V normaly works.
 ---
 
-<img align="left" src="https://www.hackthebox.com/badge/image/259694" width="350">
-.
-
----
+<img align="center" src="https://www.hackthebox.com/badge/image/259694" width="350">
